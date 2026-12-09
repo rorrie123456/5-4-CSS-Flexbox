@@ -4,36 +4,75 @@
     <meta charset="utf-8" />
     <title>Unit 4 - Flexbox</title>
     <style>
+      .book-container {
+        background-color: beige;
+        display: flex;
+        height: 300px;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .book-item {
+        background-color:aliceblue;
+        width: 200px;
+      }
+      .seabook-container {
+         background-color: beige;
+        display: flex;
+        height: 300px;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .autiesbook-container {
+        background-color: beige;
+        display: flex;
+        height: 300px;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .auntiesbook-item {
+         background-color:aliceblue;
+        width: 200px;
+      }
+
     </style>
   </head>
   <body>
     <h1>Cozy Reads</h1>
 
-      <img
+    <div class="book-container">  
+    <img
         src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1654581271i/61242426.jpg"
         width="200"
       />
-      <p>
+      <p class="book-item">
         It’s not easy to build a coffee shop in a place that has never had
         coffee before. #CozyFantasy
       </p>
-
+      </div>
+      
+      <div class="seabook-container">
     <img
       src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1569514209i/45047384.jpg"
       width="200"
     />
-    <p>
+    <p class="book-item">
       The main character must oversee an inspection of a house for magical
       children. #CozyFantasy
     </p>
+    </div>
 
+    <div class="autiesbook-container">
     <img
       src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1601307658i/53310061.jpg"
       width="200"
     />
-    <p>
+    <p class="auntiesbook-item">
       Who better to help cover up an accidental murder than overly protective
       aunties. #CozyMystery
     </p>
+    </div>
   </body>
 </html>
